@@ -271,6 +271,7 @@ The columns in each table are: **Title**, **Venue**, **Paper**, **Project**, **C
 ## Related Awesome Lists
 
 - [Awesome Robot Learning](https://github.com/RayYoh/Awesome-Robot-Learning) — general robot-learning papers and resources.
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — English and Chinese reference to robot-learning models, datasets, benchmarks, software and hardware.
 - [Awesome Robotics Manipulation](https://github.com/BaiShuanghao/Awesome-Robotics-Manipulation) — comprehensive list of robot-manipulation papers, code, and websites.
 - [Awesome Robot Visual Imitation Learning](https://github.com/ZhihaoAIRobotic/awesome-robot-visual-imitation-learning) — visual imitation learning and imitation-from-video for robotics.
 - [Awesome Imitation Learning](https://github.com/kristery/Awesome-Imitation-Learning) — curated imitation-learning resources and publications.
