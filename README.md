@@ -301,7 +301,7 @@ If you find this repository useful in your research, please consider citing it:
 ```bibtex
 @misc{bao2026awesomerobotskilllearning,
   title        = {Awesome Robot Skill Learning},
-  author       = {Bao, Erdemt},
+  author       = {Erdemt Bao and Jun Chen},
   year         = {2026},
   howpublished = {GitHub repository},
   url          = {https://github.com/erdemtbao/Awesome-Robot-Skill-Learning}
