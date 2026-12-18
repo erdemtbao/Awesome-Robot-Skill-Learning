@@ -25,6 +25,7 @@
 - [Datasets](#datasets)
 - [Learning Resources](#learning-resources)
 - [Related Awesome Lists](#related-awesome-lists)
+- [Contributors](#contributors)
 
 ## Overview
 
@@ -283,3 +284,11 @@ The columns in each table are: **Title**, **Venue**, **Paper**, **Project**, **C
 - [Awesome Humanoid Robot Learning](https://github.com/YanjieZe/awesome-humanoid-robot-learning) — humanoid robot-learning papers and resources.
 - [Awesome World Models](https://github.com/knightnemo/Awesome-World-Models) — world-model research, including robotics-relevant work.
 - [Awesome World Action Models](https://github.com/world-action-models/awesome-world-action-models) — robotics world-action models and related resources.
+
+## [Contributors](https://github.com/erdemtbao/Awesome-Robot-Skill-Learning/graphs/contributors)
+
+Thanks to all contributors!
+
+<a href="https://github.com/erdemtbao/Awesome-Robot-Skill-Learning/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=erdemtbao/Awesome-Robot-Skill-Learning" alt="Contributors" />
+</a>
