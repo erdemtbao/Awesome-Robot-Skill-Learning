@@ -26,6 +26,7 @@
 - [Learning Resources](#learning-resources)
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contributors](#contributors)
+- [Citation](#citation)
 
 ## Overview
 
@@ -292,3 +293,17 @@ Thanks to all contributors!
 <a href="https://github.com/erdemtbao/Awesome-Robot-Skill-Learning/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=erdemtbao/Awesome-Robot-Skill-Learning" alt="Contributors" />
 </a>
+
+## Citation
+
+If you find this repository useful in your research, please consider citing it:
+
+```bibtex
+@misc{bao2026awesomerobotskilllearning,
+  title        = {Awesome Robot Skill Learning},
+  author       = {Bao, Erdemt},
+  year         = {2026},
+  howpublished = {GitHub repository},
+  url          = {https://github.com/erdemtbao/Awesome-Robot-Skill-Learning}
+}
+```
